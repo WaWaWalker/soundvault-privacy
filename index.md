@@ -2,7 +2,9 @@
 
 **Developer:** Walter Walker  
 **Application:** SoundVault  
-**Contact:** walterwalker0605@outlook.com
+**Contact:** [walterwalker0605@outlook.com](mailto:walterwalker0605@outlook.com)
+
+**Last updated:** 10 December 2026
 
 ## 1. Introduction
 
@@ -48,32 +50,38 @@ Certain features require an internet connection and communicate with third-party
 
 ### LRCLIB
 
-SoundVault may send song titles, artists, album names and track durations to LRCLIB to identify matching lyrics.
+When you initiate an online lyrics search, SoundVault may send song titles, artist names and album names, where available, to LRCLIB to identify matching lyrics.
 
-Website: https://lrclib.net/
+SoundVault provides an explanation of this information transfer before the first online lyrics search. Declining this acknowledgement prevents the search from proceeding.
+
+Website: [https://lrclib.net/](https://lrclib.net/)
 
 ### MusicBrainz
 
 When online metadata lookup is enabled and used, SoundVault may send song titles and artist information to MusicBrainz to retrieve music metadata.
 
-Website: https://musicbrainz.org/
+A MusicBrainz recording identifier may also be transmitted during subsequent requests to identify associated releases and retrieve relevant metadata.
+
+Website: [https://musicbrainz.org/](https://musicbrainz.org/)
 
 ### Cover Art Archive and Internet Archive
 
-When retrieving album artwork, SoundVault may send a MusicBrainz release identifier to retrieve the corresponding cover image.
+When retrieving album artwork, SoundVault may send a MusicBrainz release identifier or request the corresponding cover image from these services.
 
 Websites:
 
-- https://coverartarchive.org/
-- https://archive.org/
+- [https://coverartarchive.org/](https://coverartarchive.org/)
+- [https://archive.org/](https://archive.org/)
 
 These services may receive standard network information, including your IP address, request timing and application identification information.
 
-Their handling and retention of information are governed by their respective policies and practices.
+External providers may record network requests and associated information in service logs. Their handling and retention of information are governed by their respective policies and practices.
 
 SoundVault's built-in metadata, lyrics and artwork lookup features do not upload your audio files, playlists or listening history to these providers.
 
 If an existing library entry references a remote audio source, playing that entry may establish a connection to the corresponding hosting service.
+
+Version code 2 and later versions using the same network security configuration block unencrypted HTTP connections. Existing library entries referencing unsupported HTTP sources may therefore be unavailable for playback.
 
 ## 5. Application permissions
 
@@ -87,7 +95,11 @@ On supported Android versions, storage access and Android's file authorisation m
 
 Used by Android's audio visualisation functionality to access waveform and frequency information from the application's playback audio session.
 
+SoundVault provides an explanation of this permission before requesting access.
+
 SoundVault does not use this feature to record conversations or ambient microphone audio. Visualisation data is not intentionally stored or uploaded by SoundVault.
+
+Users may decline this permission and continue using the application's ordinary music playback functionality.
 
 ### Internet and network access
 
@@ -96,6 +108,8 @@ Used to retrieve lyrics, music metadata and artwork, and to check network availa
 ### Notifications and background playback
 
 Used to provide media playback controls and allow music to continue playing when SoundVault is not actively displayed.
+
+SoundVault uses an Android media playback foreground service to maintain user-requested music playback while the application is in the background or the device screen is locked.
 
 ## 6. Android backup and device transfer
 
@@ -110,6 +124,7 @@ This may include:
 - Music library metadata.
 - Application preferences.
 - Saved lyrics.
+- Saved artwork.
 - Playback state.
 
 Android backup is managed by the operating system and the configured backup provider. SoundVault does not operate its own cloud backup servers.
@@ -124,13 +139,17 @@ SoundVault does not sell personal information.
 
 Android, Google Play and associated system components may independently process diagnostic or service-related information under their respective privacy policies.
 
-A bundled Android component may request an emoji font through Google Play services on supported devices.
+A bundled Android component may request an emoji font through a compatible system font provider, such as Google Play services, on supported devices. The provider may log information associated with this request. SoundVault does not supply song metadata or listening history to the font provider.
 
 ## 8. Data security
 
 SoundVault uses Android's application sandbox and platform storage protections to protect locally stored application data.
 
 Built-in online lyrics, metadata and artwork services use HTTPS endpoints.
+
+Version code 2 implements additional network security restrictions to prevent unencrypted HTTP connections made by the application.
+
+System-managed services, including Android backup, device transfer and system font providers, are subject to their respective security arrangements.
 
 However, no method of electronic storage or transmission can guarantee absolute security.
 
@@ -145,6 +164,8 @@ Deleting a music file does not necessarily remove its previous listening history
 Changes written directly into audio files may remain after SoundVault is uninstalled.
 
 Android backups and information retained by third-party services are subject to their respective retention and deletion arrangements.
+
+SoundVault does not directly control the retention or deletion of third-party service logs.
 
 ## 10. Data sharing
 
@@ -172,4 +193,4 @@ If you have questions, concerns or requests regarding this privacy policy, pleas
 
 **Walter Walker**  
 SoundVault Developer  
-walterwalker0605@outlook.com
+[walterwalker0605@outlook.com](mailto:walterwalker0605@outlook.com)
